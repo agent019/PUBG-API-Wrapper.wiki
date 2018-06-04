@@ -1,0 +1,3 @@
+- Accept Gzip compressed responses, particularly for telemetry data
+- Deserializing telemetry is done in two runs. Figure out a way to get that down to one
+- Testing and comments
